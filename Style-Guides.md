@@ -17,7 +17,8 @@ Colours (Hex):
 
 * Outline #663931
 
-![ember_idle](https://github.com/user-attachments/assets/6bdb104d-078b-48b1-a45e-47f558802a2d)
+![ember_idle](https://github.com/user-attachments/assets/39d7a013-3562-410c-8712-6dc64127ce66)
+
 
 Shading:
 2 shading colours
