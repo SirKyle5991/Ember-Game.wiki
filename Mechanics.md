@@ -1,13 +1,13 @@
-#Game Design#
+#Game Design
 
-## Gameplay Overview ##
+## Gameplay Overview
 
-##Lighting the Castle##
-### Lighting System ###
-### Cold System ###
+##Lighting the Castle
+### Lighting System
+### Cold System
 
-#PLAYER#
-#Movement#
+#PLAYER
+#Movement
 
 **Player Controls**
 
@@ -20,7 +20,7 @@ Z = Flame burst
 X = Dash 
 C = Fireball (shoot)
 
-# Enemy# 
-## Lost soul## 
+# Enemy
+## Lost soul
 
 
