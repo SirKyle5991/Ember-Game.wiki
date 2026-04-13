@@ -1,13 +1,13 @@
-#Game Design
+# Game Design
 
 ## Gameplay Overview
 
-##Lighting the Castle
+## Lighting the Castle
 ### Lighting System
 ### Cold System
 
-#PLAYER
-#Movement
+# PLAYER
+# Movement
 
 **Player Controls**
 
