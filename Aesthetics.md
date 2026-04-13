@@ -1,7 +1,18 @@
-Art Style Guide
+# Game Art Style
+## cahracter
+cute, warm fluffy
+## environment
+cold, harsh, unwelcoming
 
-Animation Standard:
-6 Frames max
+# Moodboards
+
+# Concept Art
+
+
+
+## Pixel Art Sizing Guide
+
+### Character
 
 Characters: Ember
 
@@ -24,3 +35,10 @@ Shading:
 2 shading colours
 
 ![Window](https://github.com/user-attachments/assets/762edb98-1092-4d7c-bdd1-05fcc5663991)
+
+## Animation Standards
+### Player
+
+Animation Standard:
+6 Frames max per cycle (walk, run, jump)
+
