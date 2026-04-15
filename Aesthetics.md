@@ -5,7 +5,7 @@ cute, warm fluffy
 cold, harsh, unwelcoming
 
 # Moodboards
-<img width="4828" height="2076" alt="Moodboard" src="https://github.com/user-attachments/assets/1357606a-6d19-4d88-bfda-d0d599453cc2" />
+
 # Concept Art
 
 
