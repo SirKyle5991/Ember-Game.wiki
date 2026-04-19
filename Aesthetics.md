@@ -1,5 +1,5 @@
 # Game Art Style
-## cahracter
+## character
 cute, warm fluffy
 ## environment
 cold, harsh, unwelcoming
