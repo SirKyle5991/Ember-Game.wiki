@@ -13,11 +13,12 @@
 
 Arrow key left = Move left
 Arrow key right = Move right
+Spacebar = Jump (double tap to doublejump)
 
 #Player Combat#
 
-Z = Flame burst
-X = Dash 
+X = Flame burst
+leftshift = Dash 
 C = Fireball (shoot)
 
 # Enemy
