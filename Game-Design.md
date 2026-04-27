@@ -18,8 +18,17 @@ Spacebar = Jump (double tap to doublejump)
 #Player Combat#
 
 X = Flame burst
+aoe attack within a short range around the player for dealing with enemies and puzzles
+
 leftshift = Dash 
-C = Fireball (shoot)
+short burst of speed in direction of left and right
+
+Space x2 = doublejump
+jump again while in the air
+
+C = Fireball 
+projectile attack for enemies and puzzle solving
+
 
 # Enemy
 ## Lost soul
