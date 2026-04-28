@@ -24,6 +24,7 @@ Colours (Hex):
 
 * Outline #663931
 
+* 1 pixel outline maximum
 
 
 Shading:
