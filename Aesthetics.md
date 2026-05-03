@@ -12,7 +12,9 @@ cold, harsh, unwelcoming
 
 
 ## Pixel Art Sizing Guide
+
 32 x 32 Asset Size
+
 ### Characters
 
 * 1 pixel outline maximum
@@ -47,7 +49,7 @@ Animation Standard:
 
 ### Level Assets
 
-#Tilemaps
+## Tilemaps
 
 <img width="224" height="224" alt="Ember_Tilemap" src="https://github.com/user-attachments/assets/0d8fdcec-68a7-4aef-9060-002a377adc71" />
 
