@@ -13,18 +13,21 @@ cold, harsh, unwelcoming
 
 ## Pixel Art Sizing Guide
 32 x 32 Asset Size
-### Character
+### Characters
+
+* 1 pixel outline maximum
 
 Characters: Ember
 Colours (Hex):
 
-* Outer Flame #ff6500
+#ff4500
+#ff6500
+#ffb12e
+#fffbf0
 
-* Inner Flame #ffa800
 
-* Outline #663931
+#000000
 
-* 1 pixel outline maximum
 
 
 Shading:
