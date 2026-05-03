@@ -29,6 +29,9 @@ jump again while in the air
 C = Fireball 
 projectile attack for enemies and puzzle solving
 
+W = Kill Switch
+drains health (will be used for testing and potential future applications of gameplay)
+
 
 # Enemy
 ## Lost soul
