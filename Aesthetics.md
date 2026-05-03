@@ -47,9 +47,9 @@ More Complex Environmental Asset Shading
 Animation Standard:
 6 Frames max per cycle (walk, run, jump)
 
-### Level Assets
+## Level Assets
 
-## Tilemaps
+### Tilemaps
 
 <img width="224" height="224" alt="Ember_Tilemap" src="https://github.com/user-attachments/assets/0d8fdcec-68a7-4aef-9060-002a377adc71" />
 
