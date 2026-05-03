@@ -1,5 +1,7 @@
 # Game Design
 
+## Description
+
 ## Gameplay Overview
 
 ## Lighting the Castle
