@@ -43,3 +43,7 @@ unmoving until player prox
 stationary
 drains 1 hp per second but doesnt kill you
 
+# Puzzle
+## torches and door
+## ice wall
+
