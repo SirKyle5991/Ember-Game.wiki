@@ -20,17 +20,20 @@ cold, harsh, unwelcoming
 Characters: Ember
 Colours (Hex):
 
-#ff4500
-#ff6500
-#ffb12e
-#fffbf0
+* #ff4500
+
+* #ff6500
+
+* #ffb12e
+
+* #fffbf0
 
 
-#000000
+* #000000
 
 
 
-Shading:
+## Shading:
 
 Simple Character Shading
 
@@ -41,4 +44,11 @@ More Complex Environmental Asset Shading
 
 Animation Standard:
 6 Frames max per cycle (walk, run, jump)
+
+### Level Assets
+
+#Tilemaps
+
+<img width="224" height="224" alt="Ember_Tilemap" src="https://github.com/user-attachments/assets/0d8fdcec-68a7-4aef-9060-002a377adc71" />
+
 
