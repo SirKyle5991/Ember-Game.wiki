@@ -23,7 +23,7 @@ Spacebar = Jump (double tap to doublejump)
 #Player Combat#
 
 X = Flame burst
-aoe attack within a short range around the player for dealing with enemies and puzzles
+aoe attack within a short range around the player for dealing with enemies and puzzles. produces burst of fire like a wave in a circular motion
 
 leftshift = Dash 
 short burst of speed in direction of left and right
