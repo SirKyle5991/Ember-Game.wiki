@@ -6,9 +6,11 @@ Canvas size for animations must be multiples of 2, for example: 8x8, 16x16, 32x3
 In order to organize animations it is best to add tags to separate different actions. These tags can also be used to separate different animations when exporting sprite sheets.
 
 **Tags labelling separate animations**
+
 <img width="623" height="529" alt="image" src="https://github.com/user-attachments/assets/f1ef5ffc-39ea-45f1-979b-0fc4a744bc97" />
 
 **Using the 'Split Tags' option to separate animations by tags**
+
 <img width="587" height="605" alt="image" src="https://github.com/user-attachments/assets/7a7cfee5-99f8-465d-91e0-6f1125b7db57" />
 
 
