@@ -44,5 +44,9 @@
 
 <img width="1221" height="612" alt="image" src="https://github.com/user-attachments/assets/b3ef4cf1-2898-4f48-9455-bdf39fdd3312" />
 
+**Level design notes/concepts - Ciara**
+
+<img width="724" height="691" alt="image" src="https://github.com/user-attachments/assets/66a0be74-9a7a-4137-b19b-372fe7e80642" />
+
 
 
