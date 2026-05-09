@@ -9,6 +9,7 @@ In order to organize animations it is best to add tags to separate different act
 
 <img width="623" height="529" alt="image" src="https://github.com/user-attachments/assets/f1ef5ffc-39ea-45f1-979b-0fc4a744bc97" />
 
+
 **Using the 'Split Tags' option to separate animations by tags**
 
 <img width="587" height="605" alt="image" src="https://github.com/user-attachments/assets/7a7cfee5-99f8-465d-91e0-6f1125b7db57" />
