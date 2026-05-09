@@ -64,5 +64,17 @@
 
 <img width="724" height="691" alt="image" src="https://github.com/user-attachments/assets/66a0be74-9a7a-4137-b19b-372fe7e80642" />
 
+**First asset concepts - Max**
+
+<img width="32" height="32" alt="Platform 1" src="https://github.com/user-attachments/assets/899bd428-9925-4c12-a251-00777f233b80" />
+<img width="100" height="100" alt="Platform" src="https://github.com/user-attachments/assets/92cf6e99-d408-4cc4-aaef-1ffd197028d8" />
+<img width="100" height="100" alt="TorchLit" src="https://github.com/user-attachments/assets/e0f3c03a-2b6e-4ecc-b87b-039455dc6368" />
+<img width="100" height="100" alt="TorchUnlit" src="https://github.com/user-attachments/assets/54340278-e8c0-40bf-9471-fcdf5158ad60" />
+<img width="32" height="32" alt="Platform 2" src="https://github.com/user-attachments/assets/9c44ebaf-5a99-4640-8ab6-c55ceb635a01" />
+<img width="100" height="100" alt="Rope" src="https://github.com/user-attachments/assets/302860e5-764d-4752-950a-18d9f1669f52" />
 
 
+**Level mockups - Max**
+<img width="250" height="250" alt="Window" src="https://github.com/user-attachments/assets/c02c8fa9-af0d-4ff7-9c9c-e6b7db1dbacf" />
+<img width="300" height="150" alt="Level take 2" src="https://github.com/user-attachments/assets/b3ee4781-1195-4d40-8920-a3996628135d" />
+<img width="250" height="250" alt="Window2" src="https://github.com/user-attachments/assets/290c3e46-e485-4939-bf19-9e4a021ddac2" />
