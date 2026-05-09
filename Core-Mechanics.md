@@ -1,4 +1,3 @@
-# Player Controls
 
 Arrow key left = Move left 
 Arrow key right = Move right 
@@ -16,3 +15,8 @@ Projectile attack for enemies and puzzle solving
 
 W = Kill Switch 
 Drains health (will be used for testing and potential future applications of gameplay)
+
+Health reaches zero = Player dies
+
+Bonfires restore health and act as a respawn point.
+
