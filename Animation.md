@@ -1,4 +1,5 @@
 # Using Aseprite
+**Click here for file naming conventions**
 
 Aseprite animation tutorial https://www.youtube.com/watch?v=B0enS9BJne4
 
