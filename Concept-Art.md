@@ -66,23 +66,24 @@
 
 **First asset concepts - Max**
 
-<img width="128" height="128" alt="Platform 1" src="https://github.com/user-attachments/assets/899bd428-9925-4c12-a251-00777f233b80" />
+<img width="96" height="96" alt="Platform 1" src="https://github.com/user-attachments/assets/6c615ee4-a1b9-4cb6-aa0a-2d6289459afc" />
 
-<img width="100" height="100" alt="Platform" src="https://github.com/user-attachments/assets/92cf6e99-d408-4cc4-aaef-1ffd197028d8" />
+<img width="96" height="96" alt="Platform 2" src="https://github.com/user-attachments/assets/617aa6ea-d0a5-47b0-8941-169c2f4e30e5" />
 
-<img width="100" height="100" alt="TorchLit" src="https://github.com/user-attachments/assets/e0f3c03a-2b6e-4ecc-b87b-039455dc6368" />
+<img width="100" height="100" alt="Rope" src="https://github.com/user-attachments/assets/1920356a-8279-455d-b99d-4561a945ba01" />
 
-<img width="100" height="100" alt="TorchUnlit" src="https://github.com/user-attachments/assets/54340278-e8c0-40bf-9471-fcdf5158ad60" />
+<img width="100" height="100" alt="TorchLit" src="https://github.com/user-attachments/assets/e12ceaaa-1401-461c-a071-f2bf0a3bc6b3" />
 
-<img width="128" height="128" alt="Platform 2" src="https://github.com/user-attachments/assets/9c44ebaf-5a99-4640-8ab6-c55ceb635a01" />
+<img width="100" height="100" alt="TorchUnlit" src="https://github.com/user-attachments/assets/48075aa3-05bf-4869-b340-72d73e2be8c4" />
 
-<img width="100" height="100" alt="Rope" src="https://github.com/user-attachments/assets/302860e5-764d-4752-950a-18d9f1669f52" />
+
 
 
 **Level mockups - Max**
 
-<img width="250" height="250" alt="Window" src="https://github.com/user-attachments/assets/c02c8fa9-af0d-4ff7-9c9c-e6b7db1dbacf" />
+<img width="250" height="250" alt="Window" src="https://github.com/user-attachments/assets/5a9a9699-a84e-4d9e-bb01-60783a1b757c" />
 
-<img width="300" height="150" alt="Level take 2" src="https://github.com/user-attachments/assets/b3ee4781-1195-4d40-8920-a3996628135d" />
+<img width="250" height="250" alt="Window2" src="https://github.com/user-attachments/assets/2fa2f236-8c25-4c83-b301-1554bcd4e694" />
 
+<img width="300" height="150" alt="Level take 2" src="https://github.com/user-attachments/assets/cff31a24-939d-47e5-915c-917398af82d9" />
 
