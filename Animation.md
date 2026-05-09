@@ -1,7 +1,9 @@
 # Using Aseprite
-**Click here for file naming conventions**
 
-Aseprite animation tutorial https://www.youtube.com/watch?v=B0enS9BJne4
+
+[File Naming Conventions](https://github.com/SirKyle5991/Ember-Game/wiki/Naming-Conventions)
+
+[Aseprite Animation Tutorial](https://www.youtube.com/watch?v=B0enS9BJne4)
 
 Canvas size for animations must be multiples of 2, for example: 8x8, 16x16, 32x32, 64x64
 
