@@ -6,9 +6,13 @@ Canvas size for animations must be multiples of 2, for example: 8x8, 16x16, 32x3
 # Animations Used
 **Ember**
 Idle
+
 Walk
+
 Jump
+
 Hurt
+
 Shoot
 
 **Lost Soul**
