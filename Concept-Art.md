@@ -66,6 +66,8 @@
 
 **First asset concepts - Max**
 
+<img width="100" height="100" alt="Platform" src="https://github.com/user-attachments/assets/9a662eba-51bb-4bb7-8435-c7501a422f56" />
+
 <img width="96" height="96" alt="Platform 1" src="https://github.com/user-attachments/assets/6c615ee4-a1b9-4cb6-aa0a-2d6289459afc" />
 
 <img width="96" height="96" alt="Platform 2" src="https://github.com/user-attachments/assets/617aa6ea-d0a5-47b0-8941-169c2f4e30e5" />
