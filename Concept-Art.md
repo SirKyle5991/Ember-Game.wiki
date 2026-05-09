@@ -38,6 +38,12 @@
 
 <img width="602" height="695" alt="image" src="https://github.com/user-attachments/assets/f9213640-8653-41ea-afb6-c34e2a381682" />
 
+## UI Concept Art
+
+**Healthbar test - Ciara**
+
+<img width="256" height="90" alt="HealthBar_Concept" src="https://github.com/user-attachments/assets/68125ee8-2d76-49ff-be04-8c9c66bd8007" />
+
 
 ## Environmental Concept Art
 
