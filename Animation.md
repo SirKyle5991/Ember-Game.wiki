@@ -5,6 +5,7 @@ Canvas size for animations must be multiples of 2, for example: 8x8, 16x16, 32x3
 
 # Animations Used
 **Ember**
+
 Idle
 
 Walk
@@ -16,9 +17,13 @@ Hurt
 Shoot
 
 **Lost Soul**
+
 Idle
+
 Walk
+
 Hurt
+
 Attack
 
 # Importing to Unity
