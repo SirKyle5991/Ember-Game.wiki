@@ -1,1 +1,1 @@
--
+- Player moves diagonally, moving up to the right in most cases
