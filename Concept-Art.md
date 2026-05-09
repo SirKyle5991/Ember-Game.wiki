@@ -4,6 +4,11 @@
 
 <img width="400" height="300" alt="ember concepts" src="https://github.com/user-attachments/assets/69f7d608-e9b3-47ff-acd1-0fbf061655b2" />
 
+**Ember test animation - Ciara**
+
+<img width="64" height="80" alt="idle_sprite" src="https://github.com/user-attachments/assets/0da89cb5-c818-483c-95aa-8686f4966269" />
+
+
 **New Ember concept - Ciara**
 
 <img width="150" height="150" alt="NewEmberConcept" src="https://github.com/user-attachments/assets/538641ec-afe4-4044-8d34-f57555623e2d" />
