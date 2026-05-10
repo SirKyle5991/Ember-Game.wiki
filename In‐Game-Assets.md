@@ -1,5 +1,5 @@
 # Tilemaps
-
+[File naming conventions](https://github.com/SirKyle5991/Ember-Game/wiki/Naming-Conventions)
 * Using Aseprite as our program for assets.
 * Tilemaps will be exported in the packed format in Asperite
 
