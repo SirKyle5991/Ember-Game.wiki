@@ -2,6 +2,8 @@
 
 Scripts use short and unique descriptors to differentiate from one another, such as - PlayerControler and HealthBar
 
+Scripts also use capitalization on each new word.
+
 # Animations
 
 For single animations - [Subject]_[Animationtype] e.g. Ember_Idle
