@@ -10,7 +10,7 @@ Ember is a 2D puzzle platformer, where you play as a small ember sprite who has 
 
 # Backstory
 
-Long ago... in the Kingdom of Embermore... the great fires of Embermore Castle could be seen throughout the entire kingdom. However, in a rain of gluttony and complacency, the unforgiving winter claimed the fires of Embermore Castle... all but one... It is now your responsibility to rekindle the flames of this lost kingdom and bring it back to its former glory!
+Long ago... in the Kingdom of Embermore... the great fires of Embermore Castle could be seen throughout the farthest reaches of the world. However, in a rain of gluttony and complacency, the unforgiving winter claimed the fires of Embermore Castle... all but one... It is now your responsibility to rekindle the flames of this lost kingdom and bring it back to its former glory!
 
 # Genre
 Puzzle, action-adventure, platformer
