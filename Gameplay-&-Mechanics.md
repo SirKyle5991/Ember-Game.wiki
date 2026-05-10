@@ -1,19 +1,25 @@
 # Enemies
 ## Lost soul
-hidden in environment until player prox trigger
-chases you
-restricted to platform 
-## Sucker
-unmoving until player prox
-stationary
-drains 1 hp per second but doesnt kill you
+- The lost soul mimics a pile of snow in order to catch the player off guard.
+- Once the lost soul has been "activated" by walking close to it, it will no longer return to its hidden form and instead patrol the area.
+- Its sole way of attacking is through a grab attack holding onto Ember until it dies.
 
-## Gameplay Overview
+
+## Sucker (TO BE IMPLEMENTED)
+- The sucker is a stationary enemy that sucks in air within a radius surrounding it.
+- Ember will be able to escape this attack through either dashing away or killing the Sucker.
+
+# Gameplay Overview
 
 ## Lighting the Castle
-### Lighting System
-### Cold System
 
-# Puzzle
-## torches and door
-## ice wall
+As you explore the castle you will find torches. Moving your character over unlit torches will light them, helping to both light the castle and enable you to move forward within the game.
+
+These torches can also be lit with both your fireball attack and the flameburst attack.
+
+# Puzzles
+
+Throughout the castle you may discover torches that are not possible to reach with Ember or your fireball attack. To resolve this you willl be required to use your flameburst attack, which has the ability to pierce through walls.
+
+You will also encounter rooms that are blocked off by a wall of ice. This ice can be melted away through either the flameburst ability or fireballs.
+
