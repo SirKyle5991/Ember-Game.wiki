@@ -11,27 +11,9 @@ cold, harsh, unwelcoming
 
 
 
-## Pixel Art Sizing Guide
-
-32 x 32 Asset Size
-
 ### Characters
 
 * 1 pixel outline maximum
-
-Characters: Ember
-Colours (Hex):
-
-* #ff4500
-
-* #ff6500
-
-* #ffb12e
-
-* #fffbf0
-
-
-* #000000
 
 
 
@@ -44,8 +26,7 @@ More Complex Environmental Asset Shading
 ## Animation Standards
 ### Player
 
-Animation Standard:
-6 Frames max per cycle (walk, run, jump)
+
 
 ## Level Assets
 
