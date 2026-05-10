@@ -5,5 +5,6 @@
 
 ## Description
 # Genre
+Puzzle, action-adventure, platformer
 
 
