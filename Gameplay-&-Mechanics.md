@@ -17,7 +17,7 @@ As you explore the castle you will find torches. Moving your character over unli
 
 These torches can also be lit with both your fireball attack and the flameburst attack.
 
-# Puzzles
+## Puzzles
 
 Throughout the castle you may discover torches that are not possible to reach with Ember or your fireball attack. To resolve this you willl be required to use your flameburst attack, which has the ability to pierce through walls.
 
