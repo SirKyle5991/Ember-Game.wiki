@@ -44,3 +44,4 @@ Hurt
 Attack
 
 # Importing to Unity
+- Export spritesheet from asperite, as an aseprite file and import into Unity animation folder
