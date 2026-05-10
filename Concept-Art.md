@@ -8,6 +8,10 @@
 
 <img width="64" height="80" alt="idle_sprite" src="https://github.com/user-attachments/assets/0da89cb5-c818-483c-95aa-8686f4966269" />
 
+** Early ember concepts - Ciara**
+
+<img width="840" height="636" alt="image" src="https://github.com/user-attachments/assets/e060e9ef-7e57-40d9-8304-c7ea467375f8" />
+
 
 **New Ember concept - Ciara**
 
