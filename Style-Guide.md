@@ -1,6 +1,6 @@
 # Characters
 
-- Must have a 1 pixel outline, and no larger.
+- Must have a 1 pixel outline, using a dark colour close to black.
 
 - Do not use gradients for shading.
 
