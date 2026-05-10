@@ -1,5 +1,7 @@
 # Scripts
 
+Scripts use short and unique descriptors to differentiate from one another, such as - PlayerControler and HealthBar
+
 # Animations
 
 For single animations - [Subject]_[Animationtype] e.g. Ember_Idle
