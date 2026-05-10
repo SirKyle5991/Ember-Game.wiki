@@ -25,3 +25,7 @@ You will also encounter rooms that are blocked off by a wall of ice. This ice ca
 
 ## Bonfires
 
+Bonfires are to be used as a form of checkpoint. They must be lit in order to update your checkpoint position. Once you die you will respawn at the most recently lit bonfire.
+
+Standing beside bonfires will also heal the player back up to full health.
+
