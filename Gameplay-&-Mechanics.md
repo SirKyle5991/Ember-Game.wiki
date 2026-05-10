@@ -23,3 +23,5 @@ Throughout the castle you may discover torches that are not possible to reach wi
 
 You will also encounter rooms that are blocked off by a wall of ice. This ice can be melted away through either the flameburst ability or fireballs.
 
+## Bonfires
+
