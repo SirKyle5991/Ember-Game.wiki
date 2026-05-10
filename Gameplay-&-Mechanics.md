@@ -29,3 +29,9 @@ Bonfires are to be used as a form of checkpoint. They must be lit in order to up
 
 Standing beside bonfires will also heal the player back up to full health.
 
+## Player Health
+
+Ember has five health points.
+
+Once you reach zero you will die, and then respawn at your last bonfire.
+
