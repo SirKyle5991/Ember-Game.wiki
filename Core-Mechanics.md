@@ -20,3 +20,5 @@ Health reaches zero = Player dies
 
 Bonfires restore health and act as a respawn point.
 
+Torches light when touched by player, fireball or flameburst.
+
