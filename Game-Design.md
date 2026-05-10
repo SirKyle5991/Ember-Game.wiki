@@ -1,7 +1,9 @@
 # Game Design
 
 ## Pillars
-### platformer, light the castle, elemental tool based puzzler
+- Platforming 
+- Light the castle
+- Elemental tool based puzzles
 
 ## Description
 Ember is a 2D puzzle platformer, where you play as a small ember sprite who has one goal. LIGHT UP THE CASTLE!!! As you journey through the castle you must light up each torch as you go, both lighting up the castle and melting the snow.
