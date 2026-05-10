@@ -4,7 +4,17 @@
 ### platformer, light the castle, elemental tool based puzzler
 
 ## Description
+Ember is a 2D puzzle platformer, where you play as a small ember sprite who has one goal. LIGHT UP THE CASTLE!!! As you journey through the castle you must light up each torch as you go, both lighting up the castle and melting the snow.
+
+# Backstory
+
+long ago... in the Kingdom of Embermore... the great fires of Embermore Castle could be seen throughout the entire kingdom. However, in a rain of gluttony and complacency, the unforgiving winter claimed the fires of Embermore Castle... all but one... It is now your responsibility to rekindle the flames of this lost kingdom and bring back their former glory!
+
 # Genre
 Puzzle, action-adventure, platformer
+- 2D
+- Pixel Art 
+- Fantasy
+
 
 
