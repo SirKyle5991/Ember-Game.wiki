@@ -11,12 +11,10 @@
 cute, warm, fluffy
 
 ## Enemies
+
 Haunted, disturbed and cold 
 
 # environment
 
-- Do not use outlines for environmental tilemaps 
-- Environmental assets to have slightly more detail than character sprites.
-
-cold, harsh, unwelcoming
-
+- Lighting coming from top left
+- Background only flat with minimal detail
