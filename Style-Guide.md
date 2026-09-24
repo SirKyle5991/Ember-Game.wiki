@@ -8,12 +8,18 @@
 
 ## Ember
 
-cute, warm, fluffy
-
+Keywords
+- Cute 
+- Warm
+- Fluffy
+- Round
 ## Enemies
 
-Haunted, disturbed and cold 
-
+Keywords
+- Haunted 
+- Disturbed
+- Cold 
+- Jagged
 # environment
 
 - Lighting coming from top left
