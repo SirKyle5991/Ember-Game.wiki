@@ -24,3 +24,5 @@ Keywords
 
 - Lighting coming from top left
 - Background only flat with minimal detail
+- maximum of 5 colors
+- Pillars using different color palette from bricks for clarity
