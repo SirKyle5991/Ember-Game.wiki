@@ -5,6 +5,8 @@
 
 - After core mechanics have been introduced, over time levels will become more complex and will require the player to use multiple mechanics to solve puzzles, and platform to new areas.
 
+- As the win condition is to light all torches, we need to make it so players can easily access previous torches that they might have missed.
+
 # Levels
 ## Level 1/Tutorial
 This First level aims to instruct the player of the core goal of the game, this being light the castle. Included is 'Ciggy' a character when interracted with displays the game controls. 
