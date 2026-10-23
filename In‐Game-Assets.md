@@ -21,8 +21,18 @@
 * Following 32x32 px for a single square in a grid
 * Ember must be the same size as one tile
 
-# Importing to Unity
+# Tilesetter Setting and Export Settings
 
+* Tile size 32px
+* Export as unity file
+* Keep all tiles that are relevent to current level on the same sheet.
+  
+# Importing to Unity
+ **With Tilesetter**
+*Drag to select all tiles you want to export and right click, hover over export and click unity
+ **Without Tilesetter**
 * Export tilemaps from asperite and import into Unity tilemap folder
 * Slice image and drag into tile palette
-* Create a new palette if none match the categories 
+* Create a new palette if none match the categories
+
+ 
