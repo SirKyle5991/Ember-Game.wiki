@@ -30,6 +30,9 @@
 # Importing to Unity
  **With Tilesetter**
 *Drag to select all tiles you want to export and right click, hover over export and click unity
+
+<img width="613" height="311" alt="Screenshot 2026-10-23 084309" src="https://github.com/user-attachments/assets/46c8a1cf-91ad-4943-8f9f-831463f5cd76" />
+
  **Without Tilesetter**
 * Export tilemaps from asperite and import into Unity tilemap folder
 * Slice image and drag into tile palette
