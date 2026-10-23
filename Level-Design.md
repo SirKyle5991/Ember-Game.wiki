@@ -9,9 +9,10 @@
 
 # Levels
 ## Level 1/Tutorial
-This First level aims to instruct the player of the core goal of the game, this being light the castle. Included is 'Ciggy' a character when interracted with displays the game controls. 
+This First level aims to instruct the player of the core goal of the game, this being light the castle. Included is 'Ciggy' a character when interacted with displays the game controls. 
 
 Level 1 provides the player with simple platforming challenges, so that the player can become accustomed to the games controls and feel.
+Additionally, there are some sections where the flameburst can be used to reach normally inaccessible torches. This is used to let the player start thinking about future applications of the flameburst.
 
 IMAGE OF LEVEL 1 LAYOUT
 
